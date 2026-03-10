@@ -1,0 +1,31 @@
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node / Astro (Frontend)
+frontend/node_modules/
+frontend/dist/
+frontend/.astro/
+frontend/.env
+frontend/.env.*
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Go (Backend)
+backend/bin/
+backend/tmp/
+backend/*.exe
+backend/*.out
+backend/coverage.txt
+backend/cp.out
+backend/vendor/
+
+# Database / Volumes
+docker-data/
+postgres-data/
+*.db
